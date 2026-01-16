@@ -1,0 +1,65 @@
+{
+    "id": "interview-001",
+    "title": "User Interview Flow",
+    "description": "Focuses heavily on scripts and notes.",
+    "phases": [
+        {
+            "id": "ph-intro",
+            "title": "Introduction",
+            "activities": [
+                {
+                    "id": "act-welcome",
+                    "title": "Welcome Script",
+                    "blocks": [
+                        {
+                            "id": "b-script-1",
+                            "type": "verbal",
+                            "variant": "script",
+                            "content": "Hi, thanks for coming in today. We are testing a new device."
+                        },
+                        {
+                            "id": "b-note-1",
+                            "type": "inform",
+                            "variant": "note",
+                            "content": "Wait for user to sit down."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "ph-questions",
+            "title": "Core Questions",
+            "activities": [
+                {
+                    "id": "act-q1",
+                    "title": "Background",
+                    "blocks": [
+                        {
+                            "id": "b-q1",
+                            "type": "verbal",
+                            "variant": "bullets",
+                            "content": "Ask about:",
+                            "options": {
+                                "bullets": [
+                                    "Age",
+                                    "Occupation",
+                                    "Tech usage"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "b-input-1",
+                            "type": "digital",
+                            "variant": "input",
+                            "content": "Notes on background:",
+                            "options": {
+                                "lines": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

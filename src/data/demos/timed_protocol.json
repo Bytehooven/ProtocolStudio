@@ -1,0 +1,62 @@
+{
+    "id": "timed-demo-001",
+    "title": "Timed Protocol Demo",
+    "description": "A protocol with defined durations to test the TimeKeeper system.",
+    "estDuration": 60,
+    "phases": [
+        {
+            "id": "phase-1",
+            "title": "Introduction",
+            "estDuration": 15,
+            "activities": [
+                {
+                    "id": "act-1",
+                    "title": "Welcome",
+                    "blocks": [
+                        {
+                            "id": "blk-1",
+                            "type": "verbal",
+                            "content": "Welcome to the session."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "phase-2",
+            "title": "Main Task",
+            "estDuration": 30,
+            "activities": [
+                {
+                    "id": "act-2",
+                    "title": "Perform Task",
+                    "blocks": [
+                        {
+                            "id": "blk-2",
+                            "type": "procedural",
+                            "content": "Please perform the task."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "phase-3",
+            "title": "Debrief",
+            "estDuration": 15,
+            "activities": [
+                {
+                    "id": "act-3",
+                    "title": "Closing Questions",
+                    "blocks": [
+                        {
+                            "id": "blk-3",
+                            "type": "inform",
+                            "content": "Any final thoughts?"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
